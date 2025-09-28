@@ -1,0 +1,224 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 7,
+    "passes": 6,
+    "pending": 0,
+    "failures": 1,
+    "testsRegistered": 7,
+    "passPercent": 85.71428571428571,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false,
+    "start": "2025-09-28T14:11:30.483Z",
+    "end": "2025-09-28T14:13:11.422Z",
+    "duration": 100939
+  },
+  "results": [
+    {
+      "uuid": "55f5e3f5-321a-4dd2-ab3f-86868e1b8288",
+      "title": "",
+      "fullFile": "cypress\\e2e\\Quiz3.cy.js",
+      "file": "cypress\\e2e\\Quiz3.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "4efd5210-ae2c-4733-917f-f1caf393be40",
+          "title": "Login OrangeHRM Test Case",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "User try to log in using valid username and valid password",
+              "fullTitle": "Login OrangeHRM Test Case User try to log in using valid username and valid password",
+              "timedOut": null,
+              "duration": 28722,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://opensource-demo.orangehrmlive.com/');\ncy.get('input[name=\"username\"]').type('Admin');\ncy.get('input[name=\"password\"]').type('admin123');\ncy.get('button[type=\"submit\"]').click();\n// Assertion\ncy.url().should('include', '/dashboard');\ncy.get('h6').should('contain', 'Dashboard');",
+              "err": {},
+              "uuid": "cc4baf28-332f-41ac-b2cc-99424f7e8327",
+              "parentUUID": "4efd5210-ae2c-4733-917f-f1caf393be40",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "User try to log in using valid username and invalid password",
+              "fullTitle": "Login OrangeHRM Test Case User try to log in using valid username and invalid password",
+              "timedOut": null,
+              "duration": 19446,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://opensource-demo.orangehrmlive.com/');\ncy.get('input[name=\"username\"]').type('Admin');\ncy.get('input[name=\"password\"]').type('Raisha');\ncy.get('button[type=\"submit\"]').click();\n// Assertion\ncy.get('.oxd-alert-content').should('contain', 'Invalid credentials');",
+              "err": {},
+              "uuid": "c65adcc5-a9f0-46c8-ad35-d31f8335a48e",
+              "parentUUID": "4efd5210-ae2c-4733-917f-f1caf393be40",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "User try to log in using invalid username and valid password",
+              "fullTitle": "Login OrangeHRM Test Case User try to log in using invalid username and valid password",
+              "timedOut": null,
+              "duration": 14574,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://opensource-demo.orangehrmlive.com/');\ncy.get('input[name=\"username\"]').type('Raisha');\ncy.get('input[name=\"password\"]').type('admin123');\ncy.get('button[type=\"submit\"]').click();\n// Assertion\ncy.get('.oxd-alert-content').should('contain', 'Invalid credentials');",
+              "err": {},
+              "uuid": "a217341a-eba9-4f14-ad7e-42772584b557",
+              "parentUUID": "4efd5210-ae2c-4733-917f-f1caf393be40",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "User try lo log in using valid username and empty password",
+              "fullTitle": "Login OrangeHRM Test Case User try lo log in using valid username and empty password",
+              "timedOut": null,
+              "duration": 11072,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://opensource-demo.orangehrmlive.com/');\ncy.get('input[name=\"username\"]').type('Admin');\ncy.get('button[type=\"submit\"]').click();\n// Assertion\ncy.get('.oxd-input-group .oxd-text').should('contain', 'Required');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `input[name=\"username\"]`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `input[name=\"username\"]`, but never found it.\n    at Context.eval (webpack://cypress/./cypress/e2e/Quiz3.cy.js:40:7)",
+                "diff": null
+              },
+              "uuid": "437687b1-e8d5-445a-bcf7-39c51ef721cd",
+              "parentUUID": "4efd5210-ae2c-4733-917f-f1caf393be40",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "User try to log in using empty username and valid password",
+              "fullTitle": "Login OrangeHRM Test Case User try to log in using empty username and valid password",
+              "timedOut": null,
+              "duration": 4023,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://opensource-demo.orangehrmlive.com/');\ncy.get('input[name=\"password\"]').type('admin123');\ncy.get('button[type=\"submit\"]').click();\n// Assertion\ncy.get('.oxd-input-group .oxd-text').should('contain', 'Required');",
+              "err": {},
+              "uuid": "5ac08046-048d-4a4f-b69e-6520247eb460",
+              "parentUUID": "4efd5210-ae2c-4733-917f-f1caf393be40",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "User try to log in using empty username and empty password",
+              "fullTitle": "Login OrangeHRM Test Case User try to log in using empty username and empty password",
+              "timedOut": null,
+              "duration": 3348,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://opensource-demo.orangehrmlive.com/');\ncy.get('button[type=\"submit\"]').click();\n// Assertion\ncy.get('.oxd-input-group .oxd-text').should('contain', 'Required');",
+              "err": {},
+              "uuid": "2c3a0ddd-0c1d-4b2a-98ca-f96a66fdcddf",
+              "parentUUID": "4efd5210-ae2c-4733-917f-f1caf393be40",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "User forgot the password and clicks \"Forgot your password?\" button",
+              "fullTitle": "Login OrangeHRM Test Case User forgot the password and clicks \"Forgot your password?\" button",
+              "timedOut": null,
+              "duration": 6332,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://opensource-demo.orangehrmlive.com/');\ncy.contains('Forgot your password?').click();\n// Assertion\ncy.url().should('include', '/auth/requestPasswordResetCode');\ncy.get('h6').should('contain', 'Reset Password');",
+              "err": {},
+              "uuid": "faf8fa93-a11b-424a-b4e3-4fb459e8f0c8",
+              "parentUUID": "4efd5210-ae2c-4733-917f-f1caf393be40",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "cc4baf28-332f-41ac-b2cc-99424f7e8327",
+            "c65adcc5-a9f0-46c8-ad35-d31f8335a48e",
+            "a217341a-eba9-4f14-ad7e-42772584b557",
+            "5ac08046-048d-4a4f-b69e-6520247eb460",
+            "2c3a0ddd-0c1d-4b2a-98ca-f96a66fdcddf",
+            "faf8fa93-a11b-424a-b4e3-4fb459e8f0c8"
+          ],
+          "failures": [
+            "437687b1-e8d5-445a-bcf7-39c51ef721cd"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 87517,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.3.0"
+    }
+  }
+}
