@@ -1,0 +1,8 @@
+{
+    "searchName": "John",
+    "validName": "John Doe",
+    "invalidName": "TidakAdaNama",
+    "jobTitle": "Account Assistant",
+    "location": "New York Sales Office",
+    "allEmployees": ["JOHN DOE"]
+}
